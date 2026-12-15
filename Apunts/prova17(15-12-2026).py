@@ -1,3 +1,6 @@
+def longitud(n):
+    return len(n)
+# Programa principal
 n = input("")
 print("La longitud és {}".format(longitud(n)))
 
@@ -9,4 +12,6 @@ while not sortir:
         sortir = True
     else:
         l.append(x)
+
+
 print("La longitud de la llista és {}".format(longitud(l)))
